@@ -4,17 +4,28 @@
   "description": "Disposable regression fixture; not for production use",
   "variables": {
     "enabled": true,
-    "filePatterns": { "mode": "include", "patterns": ["*.txt"] },
+    "filePatterns": {
+      "mode": "include",
+      "patterns": [
+        "*.txt"
+      ]
+    },
     "delimiter": "%",
     "inquirerQuestions": [
-      { "name": "appName", "type": "input", "message": "QA project name", "default": "qa-default", "required": true }
+      {
+        "name": "appName",
+        "type": "input",
+        "message": "QA project name",
+        "default": "qa-default",
+        "required": true
+      }
     ]
   },
   "hooks": {
     "after_write": {
       "stage": "after_write",
       "scriptType": "shell",
-      "script": "printf 'QA hook completed\\n' > qa-hook.txt",
+      "script": "exit 7",
       "errorHandling": "stop"
     }
   }
