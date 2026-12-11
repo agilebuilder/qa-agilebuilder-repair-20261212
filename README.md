@@ -8,3 +8,5 @@ Its optional `after_write` hook only writes `qa-hook.txt` in the generated test 
 Hooks remain disabled unless the tester explicitly enables them.
 
 No credentials or user information belong in this repository.
+
+This test branch covers warn. The optional after_write hook intentionally exits with code 7.
