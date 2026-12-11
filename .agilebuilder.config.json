@@ -4,10 +4,20 @@
   "description": "Disposable regression fixture; not for production use",
   "variables": {
     "enabled": true,
-    "filePatterns": { "mode": "include", "patterns": ["*.txt"] },
+    "filePatterns": {
+      "mode": "include",
+      "patterns": [
+        "*.txt"
+      ]
+    },
     "delimiter": "%",
     "inquirerQuestions": [
-      { "name": "appName", "type": "input", "message": "QA project name", "default": "qa-default", "required": true }
+      {
+        "name": "appName",
+        "type": "input",
+        "message": "QA project name",
+        "required": true
+      }
     ]
   },
   "hooks": {
